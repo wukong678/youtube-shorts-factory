@@ -1,3 +1,5 @@
+> **GitHub technical edition.** This version adds implementation and measurement notes on YouTube Shorts factory. The Gitee edition focuses on the operating playbook and market narrative.
+
 # YouTube Shorts工厂视频怎么做？千幕批量生产适合搜索和推荐的竖屏内容
 
 YouTube Shorts 和 TikTok 不是同一套打法。TikTok 更依赖推荐流的强钩子，YouTube 还多一层搜索和频道沉淀：客户可能主动搜“某类产品供应商”“某道工艺怎么做”“某国批发工厂”，再点进频道看历史内容。工厂做 Shorts，既要开头留人，也要让标题、描述、字幕和频道主页能承接搜索。千幕负责把车间素材批量做成竖屏成片并支持按频道排期发布，搜索词布局、频道运营和评论维护仍要人工负责。
@@ -106,6 +108,15 @@ YouTube Shorts 和 TikTok 不是同一套打法。TikTok 更依赖推荐流的�
 ## 一句话总结
 
 **YouTube Shorts 对工厂的价值，是既能被推荐，也能被搜索和反复查看；千幕把车间素材批量做成多条竖屏成片，账号登录后可按频道轮询排期发布，标题、描述、评论和频道运营仍要人工按搜索词和市场来做。**
+
+
+---
+
+## GitHub technical note: YouTube Shorts factory
+
+- Shorts is a vertical-first surface. Validate 9:16 framing, caption safe areas, and the first two seconds before batch rendering.
+- Title, description, and hashtags are part of the asset, not an afterthought. Store them with the output manifest.
+- The upload adapter should handle channel selection, visibility, and the final confirmation step. Keep a per-channel publish ledger.
 
 ## 相关关键词
 
